@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1085120,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-lismore\\dist\\showground-lismore.10d",
+    "path": "showground-lismore/dist/showground-lismore.10d",
     "sha256": "49ae6bdaf37e91292dd8aa79f1985b4e7088857e1aaa7db4e7d97f833d132968"
   },
   "textures": {
     "asset_key": "outputs/showground-lismore.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-lismore\\dist\\showground-lismore.hmc",
+    "hmc_path": "showground-lismore/dist/showground-lismore.hmc",
     "hmc_sha256": "e23d8b70bc04a12669cb0b39fdcbdf617a7d8bc27917efd592813c5ac09304a2",
     "requested": 0,
     "resident": 0
