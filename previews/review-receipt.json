@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      246.75,
-      20.280000686645508,
-      246.75
+      251.66314697265625,
+      20.490875244140625,
+      251.66314697265625
     ],
     "bounds_min": [
-      -246.75,
-      0.0,
-      -246.75
+      -251.66314697265625,
+      -0.01589583232998848,
+      -251.66314697265625
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 985.2343139648438,
+    "camera_distance": 1004.8445434570312,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      10.140000343322754,
+      10.237489700317383,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 985.2343139648438,
+    "requested_camera_distance": 1004.8445434570312,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 22992,
-    "vertex_count": 11730,
+    "triangle_count": 75888,
+    "vertex_count": 38178,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 384384,
-    "path": "\\/?/<workspace>/poiesis/showground-lismore/dist/showground-lismore.10d",
-    "sha256": "723c0ee32481a76304f43b0cb11ca0a60edadbccd9d32f367a63ceb9d09930b7"
+    "bytes": 1085120,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-lismore\\dist\\showground-lismore.10d",
+    "sha256": "49ae6bdaf37e91292dd8aa79f1985b4e7088857e1aaa7db4e7d97f833d132968"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-lismore.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-lismore\\dist\\showground-lismore.hmc",
+    "hmc_sha256": "e23d8b70bc04a12669cb0b39fdcbdf617a7d8bc27917efd592813c5ac09304a2",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 253925,
-      "camera_distance_applied": 985.2343139648438,
-      "camera_distance_requested": 985.2343139648438,
+      "bytes": 686480,
+      "camera_distance_applied": 1004.8445434570312,
+      "camera_distance_requested": 1004.8445434570312,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        10.140000343322754,
+        10.237489700317383,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "2f1014e52d5eea3e3f93f68279900a398200f1aedb223742f4d71638680e052a",
-      "width": 2048
+      "height": 768,
+      "sha256": "7e57e0bc74e9cd91905ea7090632057ea4db9be1073874eb58cf2762f3834c2c",
+      "width": 768
     },
     {
-      "bytes": 166794,
-      "camera_distance_applied": 985.2343139648438,
-      "camera_distance_requested": 985.2343139648438,
+      "bytes": 673299,
+      "camera_distance_applied": 1004.8445434570312,
+      "camera_distance_requested": 1004.8445434570312,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        10.140000343322754,
+        10.237489700317383,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "a10908ddd3fc3523bb191a39449da2e1907f8737d2c046cd2de1cd00246edb00",
-      "width": 2048
+      "height": 768,
+      "sha256": "d60307e856f884e0320cf82861ac95e91ce589ab28c94012b58c10335ad4bb3e",
+      "width": 768
     },
     {
-      "bytes": 178987,
-      "camera_distance_applied": 985.2343139648438,
-      "camera_distance_requested": 985.2343139648438,
+      "bytes": 673375,
+      "camera_distance_applied": 1004.8445434570312,
+      "camera_distance_requested": 1004.8445434570312,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        10.140000343322754,
+        10.237489700317383,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "eacbdff119c9ef55a02c020ad22332e568ad2731a040c300fab40638f79a4dc4",
-      "width": 2048
+      "height": 768,
+      "sha256": "d55a3c5c076a0f0d36602e36fa5ae1dca8977fd2ca1884e4c310256df9878a2b",
+      "width": 768
     }
   ]
 }
